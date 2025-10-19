@@ -1,0 +1,42 @@
+[package]
+name = "mcp-eht"
+version = "0.1.0"
+edition = "2021"
+description = "Ethereum Trading MCP Server - AI agents interface for Ethereum operations"
+license = "MIT"
+repository = "https://github.com/your-username/mcp-eht"
+keywords = ["ethereum", "mcp", "blockchain", "defi", "uniswap"]
+categories = ["web-programming", "api-bindings"]
+
+[dependencies]
+# Async runtime
+tokio = { version = "1.0", features = ["full"] }
+
+# Ethereum client
+ethers = "2.0"
+
+# Serialization
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+
+# Precise decimal arithmetic
+rust_decimal = { version = "1.0", features = ["serde"] }
+
+# HTTP client for price APIs
+reqwest = { version = "0.12", features = ["json"] }
+
+# Logging
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+
+# Environment variables
+dotenv = "0.15"
+
+# Error handling
+anyhow = "1.0"
+
+# Time handling
+chrono = { version = "0.4", features = ["serde"] }
+
+# Async traits
+async-trait = "0.1"
